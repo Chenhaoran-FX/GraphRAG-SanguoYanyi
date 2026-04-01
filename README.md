@@ -1,3 +1,4 @@
+
 # 🔮 GraphRAG · 三国演义智能问答系统
 
 > 基于**知识图谱增强检索（GraphRAG）**的《三国演义》智能问答系统，结合 Neo4j 图数据库、FAISS 向量检索与大语言模型，实现多跳推理、可视化溯源与原文引用。
@@ -288,3 +289,7 @@ venv\Scripts\streamlit.exe run main.py
 ## 📄 License
 
 MIT License © 2026
+
+# GraphRAG-SanguoYanyi
+A GraphRAG system for Romance of the Three Kingdoms — combines Neo4j knowledge graph, FAISS vector search, and LLM (via SiliconFlow API) to enable multi-hop reasoning and evidence-grounded Q&amp;A with interactive graph visualization. Built with LangChain + Streamlit.
+
